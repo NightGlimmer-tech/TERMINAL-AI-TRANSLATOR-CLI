@@ -1,0 +1,3 @@
+set "AITRANS_HOST="
+set "AITRANS_USER=root"
+set "AITRANS_PORT=22"
